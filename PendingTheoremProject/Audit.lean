@@ -1,0 +1,59 @@
+/-
+Copyright (c) 2026 Kyler. All rights reserved.
+Authors: Kyler
+-/
+import PendingTheoremProject
+
+/-!
+# C2 axiom audit
+
+Building this module asks Lean to report every axiom used by each externally
+relevant theorem. The intended result contains only Lean/Mathlib logical
+principles and no C2-specific axiom.
+-/
+
+#print axioms C2DynamicLowRank.factorized_score_identity
+#print axioms C2DynamicLowRank.score_error_le_row_error
+#print axioms C2DynamicLowRank.tracker_quantization_error_composes
+#print axioms C2DynamicLowRank.frozen_bank_exact_exceptions_row_bound
+#print axioms C2DynamicLowRank.projection_is_pointwise_optimal
+#print axioms C2DynamicLowRank.fixed_subspace_factorization_iff
+#print axioms C2DynamicLowRank.bounded_rank_factorization_exists_iff
+#print axioms C2DynamicLowRank.frozen_basis_bank_row_certificate
+#print axioms C2DynamicLowRank.FrozenBasisBank.decode_eq_of_extends
+#print axioms C2DynamicLowRank.boundary_margin_survives
+#print axioms C2DynamicLowRank.IsTopK.eq_of_strict
+#print axioms C2DynamicLowRank.topK_stability_of_margin
+#print axioms C2DynamicLowRank.recallAtKLoss_le_disagreement
+#print axioms C2DynamicLowRank.storage_ratio_exact
+#print axioms C2DynamicLowRank.storage_target_iff
+#print axioms C2DynamicLowRank.eighty_percent_reduction_iff
+#print axioms C2DynamicLowRank.equal_precision_ratio
+#print axioms C2DynamicLowRank.exception_fraction_iff
+#print axioms C2DynamicLowRank.basis_density_le_of_min_generation_size
+#print axioms C2DynamicLowRank.exact_scan_work_ratio
+#print axioms C2DynamicLowRank.numerical_example_structural_ratio
+#print axioms C2DynamicLowRank.numerical_example_exception_fraction
+#print axioms C2DynamicLowRank.retrieval_failure_measure_le_margin_mass
+#print axioms C2DynamicLowRank.combined_failure_measure_le
+#print axioms C2DynamicLowRank.expected_recall_loss_le_margin_add_index
+#print axioms C2DynamicLowRank.residual_le_initial_add_path
+#print axioms C2DynamicLowRank.residual_le_initial_add_window
+#print axioms C2DynamicLowRank.projector_residual_le_cumulative_drift
+#print axioms C2DynamicLowRank.bounded_local_drift_can_accumulate_without_bound
+#print axioms C2DynamicLowRank.row_bound_implies_energy_bound
+#print axioms C2DynamicLowRank.energy_screening_refutes_row_bound
+#print axioms C2DynamicLowRank.standard_basis_trace_obstruction
+#print axioms C2DynamicLowRank.standard_basis_width_lower_bound
+#print axioms C2DynamicLowRank.truncated_svd_residual_energy_eq_tail
+#print axioms C2DynamicLowRank.truncated_svd_rms_lower_bound
+#print axioms C2DynamicLowRank.truncated_svd_row_le_next_singular_value
+#print axioms C2DynamicLowRank.singular_tail_rowwise_necessary_condition
+#print axioms C2DynamicLowRank.singular_tail_screening_refutes_row_bound
+#print axioms C2DynamicLowRank.projector_residual_energy_eq
+#print axioms C2DynamicLowRank.orthogonal_projector_standard_basis_obstruction
+#print axioms C2DynamicLowRank.eighty_percent_rank_forces_large_standard_basis_error
+#print axioms C2DynamicLowRank.no_uniform_small_error_at_eighty_percent_rank
+#print axioms C2DynamicLowRank.rank_zero_unit_memory_obstruction
+#print axioms C2DynamicLowRank.certified_piecewise_dynamic_low_rank_memory
+#print axioms C2DynamicLowRank.certified_frozen_basis_bank_memory

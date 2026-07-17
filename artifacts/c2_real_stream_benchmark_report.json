@@ -1,0 +1,366 @@
+{
+  "datasets": [
+    {
+      "ann_build_seconds": 0.92763225,
+      "bank": {
+        "count": 200000,
+        "exception_count": 10185,
+        "exception_fraction": 0.050925,
+        "max_certified_row_error": 0.9122412204742432
+      },
+      "checks": {
+        "c2_star_empirical_target": false,
+        "certified_row_error": true,
+        "embedding_payload_reduction_at_least_80_percent": true,
+        "mean_recall_loss_at_most_1_percent": false,
+        "total_reduction_at_least_80_percent": false
+      },
+      "dataset": "GloVe 25 angular",
+      "generations": [
+        {
+          "basis_seconds": 0.005790249999999997,
+          "compressed_count": 47507,
+          "encode_seconds": 0.0,
+          "exception_count": 2493,
+          "exception_fraction": 0.04986,
+          "fit_count": 50000,
+          "generation": 0,
+          "input_count": 50000,
+          "residual_max": 0.9122412204742432,
+          "residual_mean": 0.7265089750289917,
+          "residual_p95": 0.8839840650558471,
+          "wall_encode_seconds": 0.02137575
+        },
+        {
+          "basis_seconds": 0.008482167000000013,
+          "compressed_count": 47434,
+          "encode_seconds": 0.0,
+          "exception_count": 2566,
+          "exception_fraction": 0.05132,
+          "fit_count": 50000,
+          "generation": 1,
+          "input_count": 50000,
+          "residual_max": 0.9122200608253479,
+          "residual_mean": 0.7274170517921448,
+          "residual_p95": 0.8843409478664398,
+          "wall_encode_seconds": 0.02858216699999999
+        },
+        {
+          "basis_seconds": 0.012468124999999969,
+          "compressed_count": 47441,
+          "encode_seconds": 0.0,
+          "exception_count": 2559,
+          "exception_fraction": 0.05118,
+          "fit_count": 50000,
+          "generation": 2,
+          "input_count": 50000,
+          "residual_max": 0.9122335910797119,
+          "residual_mean": 0.7262565493583679,
+          "residual_p95": 0.8841667175292969,
+          "wall_encode_seconds": 0.02117237500000002
+        },
+        {
+          "basis_seconds": 0.06571054199999998,
+          "compressed_count": 47433,
+          "encode_seconds": 0.0,
+          "exception_count": 2567,
+          "exception_fraction": 0.05134,
+          "fit_count": 50000,
+          "generation": 3,
+          "input_count": 50000,
+          "residual_max": 0.9122399091720581,
+          "residual_mean": 0.7275635004043579,
+          "residual_p95": 0.8847887873649597,
+          "wall_encode_seconds": 0.030077124999999982
+        }
+      ],
+      "normalization": "L2-normalized train and query rows; maximum inner product equals angular ranking",
+      "persistence": {
+        "ann_path": "artifacts/runtime/v2/glove-25-angular/ann",
+        "bank_path": "artifacts/runtime/v2/glove-25-angular/bank",
+        "enabled": true
+      },
+      "queries": {
+        "ann_latency_seconds": {
+          "max": 0.029967791999999882,
+          "mean": 0.00602318917000003,
+          "p50": 0.005222645500000178,
+          "p95": 0.012075584800000656
+        },
+        "ann_set_disagreement_rate": 0.03,
+        "checks": {
+          "combined_disagreement_le_empirical_union_bound": true,
+          "compression_disagreement_le_low_margin_rate": true,
+          "mean_recall_loss_le_combined_disagreement": true,
+          "online_certificates_sound": true
+        },
+        "compression_set_disagreement_rate": 1.0,
+        "empirical_union_bound": 1.0,
+        "factor_scan_latency_seconds": {
+          "max": 0.04595329100000001,
+          "mean": 0.024644501280000012,
+          "p50": 0.024477811999999877,
+          "p95": 0.03595308895000027
+        },
+        "factor_vs_ann_recall_at_k": {
+          "max": 1.0,
+          "mean": 0.9969999999999999,
+          "p50": 1.0,
+          "p95": 1.0
+        },
+        "mean_raw_vs_ann_recall_loss": 0.971,
+        "online_certificate_violations": 0,
+        "online_compression_certificate_rate": 0.0,
+        "raw_low_margin_rate": 1.0,
+        "raw_scan_latency_seconds": {
+          "max": 0.01464741699999994,
+          "mean": 0.005784207019999996,
+          "p50": 0.005357895999999807,
+          "p95": 0.010925127099999843
+        },
+        "raw_vs_ann_recall_at_k": {
+          "max": 0.4,
+          "mean": 0.028999999999999998,
+          "p50": 0.0,
+          "p95": 0.20499999999999974
+        },
+        "raw_vs_ann_set_disagreement_rate": 1.0,
+        "raw_vs_factor_recall_at_k": {
+          "max": 0.4,
+          "mean": 0.028999999999999998,
+          "p50": 0.0,
+          "p95": 0.20499999999999974
+        }
+      },
+      "source": {
+        "benchmark_query_count": 100,
+        "dimension": 25,
+        "file_distance": "angular",
+        "source_query_count": 10000,
+        "source_train_count": 1183514,
+        "stream_train_count": 200000
+      },
+      "source_sha256": "51004cb0ae962159f0db507a51fec2b395de14b166f55976c89f16bd2f8b6391",
+      "source_url": "https://ann-benchmarks.com/glove-25-angular.hdf5",
+      "storage": {
+        "ann_bytes": 21846710,
+        "basis_bytes": 2000,
+        "code_bytes": 1898150,
+        "codec_bytes": 4518650,
+        "codec_ratio": 0.2259325,
+        "count": 200000,
+        "dimension": 25,
+        "embedding_payload_bytes": 2918650,
+        "embedding_payload_ratio": 0.1459325,
+        "exception_bytes": 1018500,
+        "exception_count": 10185,
+        "exception_fraction": 0.050925,
+        "extra_bytes": 0,
+        "generations": 4,
+        "id_bytes": 1600000,
+        "rank": 5,
+        "raw_bytes": 20000000,
+        "total_bytes": 26365360,
+        "total_ratio": 1.318268
+      },
+      "stream_protocol": {
+        "candidate_multiplier": 8,
+        "code_dtype": "float16",
+        "epsilon_calibration_quantile": 0.95,
+        "fixed_epsilon": 0.9122422784566878,
+        "generation_size": 50000,
+        "hnsw_ef_construction": 160,
+        "hnsw_ef_search": 160,
+        "hnsw_m": 8,
+        "rank": 5,
+        "rank_fraction": 0.2,
+        "top_k": 10
+      }
+    },
+    {
+      "ann_build_seconds": 1.4009352920000016,
+      "bank": {
+        "count": 200000,
+        "exception_count": 12596,
+        "exception_fraction": 0.06298,
+        "max_certified_row_error": 0.0830509141087532
+      },
+      "checks": {
+        "c2_star_empirical_target": false,
+        "certified_row_error": true,
+        "embedding_payload_reduction_at_least_80_percent": true,
+        "mean_recall_loss_at_most_1_percent": false,
+        "total_reduction_at_least_80_percent": false
+      },
+      "dataset": "Last.fm 64 angular",
+      "generations": [
+        {
+          "basis_seconds": 0.6324896670000006,
+          "compressed_count": 47725,
+          "encode_seconds": 0.0,
+          "exception_count": 2275,
+          "exception_fraction": 0.0455,
+          "fit_count": 50000,
+          "generation": 0,
+          "input_count": 50000,
+          "residual_max": 0.0830509141087532,
+          "residual_mean": 0.019929714500904083,
+          "residual_p95": 0.0626482680439949,
+          "wall_encode_seconds": 0.026474709000000374
+        },
+        {
+          "basis_seconds": 0.5756460419999998,
+          "compressed_count": 47145,
+          "encode_seconds": 0.0,
+          "exception_count": 2855,
+          "exception_fraction": 0.0571,
+          "fit_count": 50000,
+          "generation": 1,
+          "input_count": 50000,
+          "residual_max": 0.08305083215236664,
+          "residual_mean": 0.021902184933423996,
+          "residual_p95": 0.06707553863525388,
+          "wall_encode_seconds": 0.04814649999999965
+        },
+        {
+          "basis_seconds": 0.7985144159999997,
+          "compressed_count": 46393,
+          "encode_seconds": 0.0,
+          "exception_count": 3607,
+          "exception_fraction": 0.07214,
+          "fit_count": 50000,
+          "generation": 2,
+          "input_count": 50000,
+          "residual_max": 0.08304382860660553,
+          "residual_mean": 0.023694803938269615,
+          "residual_p95": 0.06897824108600617,
+          "wall_encode_seconds": 0.031203584000000006
+        },
+        {
+          "basis_seconds": 0.5286525420000006,
+          "compressed_count": 46141,
+          "encode_seconds": 0.0,
+          "exception_count": 3859,
+          "exception_fraction": 0.07718,
+          "fit_count": 50000,
+          "generation": 3,
+          "input_count": 50000,
+          "residual_max": 0.08304198086261749,
+          "residual_mean": 0.02453918568789959,
+          "residual_p95": 0.06938637048006058,
+          "wall_encode_seconds": 0.03719062500000092
+        }
+      ],
+      "normalization": "L2-normalized train and query rows; maximum inner product equals angular ranking",
+      "persistence": {
+        "ann_path": "artifacts/runtime/v2/lastfm-64-dot/ann",
+        "bank_path": "artifacts/runtime/v2/lastfm-64-dot/bank",
+        "enabled": true
+      },
+      "queries": {
+        "ann_latency_seconds": {
+          "max": 0.031195625000000504,
+          "mean": 0.005749051270000045,
+          "p50": 0.0051864374999999185,
+          "p95": 0.010766596150000217
+        },
+        "ann_set_disagreement_rate": 0.08,
+        "checks": {
+          "combined_disagreement_le_empirical_union_bound": true,
+          "compression_disagreement_le_low_margin_rate": true,
+          "mean_recall_loss_le_combined_disagreement": true,
+          "online_certificates_sound": true
+        },
+        "compression_set_disagreement_rate": 0.48,
+        "empirical_union_bound": 1.0,
+        "factor_scan_latency_seconds": {
+          "max": 0.04952858300000074,
+          "mean": 0.024475490010000003,
+          "p50": 0.023984521000000036,
+          "p95": 0.0373596872000002
+        },
+        "factor_vs_ann_recall_at_k": {
+          "max": 1.0,
+          "mean": 0.986,
+          "p50": 1.0,
+          "p95": 1.0
+        },
+        "mean_raw_vs_ann_recall_loss": 0.10699999999999996,
+        "online_certificate_violations": 0,
+        "online_compression_certificate_rate": 0.0,
+        "raw_low_margin_rate": 1.0,
+        "raw_scan_latency_seconds": {
+          "max": 0.018672625000000664,
+          "mean": 0.006042661689999953,
+          "p50": 0.005580479499998958,
+          "p95": 0.011952694100001349
+        },
+        "raw_vs_ann_recall_at_k": {
+          "max": 1.0,
+          "mean": 0.893,
+          "p50": 0.9,
+          "p95": 1.0
+        },
+        "raw_vs_ann_set_disagreement_rate": 0.52,
+        "raw_vs_factor_recall_at_k": {
+          "max": 1.0,
+          "mean": 0.9050000000000001,
+          "p50": 1.0,
+          "p95": 1.0
+        }
+      },
+      "source": {
+        "benchmark_query_count": 100,
+        "dimension": 65,
+        "file_distance": "angular",
+        "source_query_count": 50000,
+        "source_train_count": 292385,
+        "stream_train_count": 200000
+      },
+      "source_sha256": "2bb2886857b01fabf939fcb7478717cd9ecf03b3fa66f0f0bef325f510ce38fd",
+      "source_url": "https://ann-benchmarks.com/lastfm-64-dot.hdf5",
+      "storage": {
+        "ann_bytes": 30051447,
+        "basis_bytes": 13520,
+        "code_bytes": 4872504,
+        "codec_bytes": 9760984,
+        "codec_ratio": 0.18771123076923077,
+        "count": 200000,
+        "dimension": 65,
+        "embedding_payload_bytes": 8160984,
+        "embedding_payload_ratio": 0.156942,
+        "exception_bytes": 3274960,
+        "exception_count": 12596,
+        "exception_fraction": 0.06298,
+        "extra_bytes": 0,
+        "generations": 4,
+        "id_bytes": 1600000,
+        "rank": 13,
+        "raw_bytes": 52000000,
+        "total_bytes": 39812431,
+        "total_ratio": 0.765623673076923
+      },
+      "stream_protocol": {
+        "candidate_multiplier": 8,
+        "code_dtype": "float16",
+        "epsilon_calibration_quantile": 0.95,
+        "fixed_epsilon": 0.08305228538811195,
+        "generation_size": 50000,
+        "hnsw_ef_construction": 160,
+        "hnsw_ef_search": 160,
+        "hnsw_m": 8,
+        "rank": 13,
+        "rank_fraction": 0.2,
+        "top_k": 10
+      }
+    }
+  ],
+  "elapsed_seconds": 13.909216709,
+  "environment": {
+    "numpy": "1.26.4",
+    "platform": "macOS-26.5.2-arm64-arm-64bit",
+    "python": "3.9.6 (default, May 22 2026, 11:13:45) \n[Clang 21.0.0 (clang-2100.1.1.101)]"
+  },
+  "generated_at": "2026-07-17T01:43:57.483002+00:00",
+  "schema_version": 1
+}

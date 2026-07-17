@@ -1,0 +1,9 @@
+/.lake
+/.venv
+/.pytest_cache
+/artifacts/runtime
+/benchmarks/data
+/benchmarks/work
+__pycache__/
+*.py[cod]
+*.egg-info/
